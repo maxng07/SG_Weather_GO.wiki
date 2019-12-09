@@ -176,11 +176,11 @@ Using Haversine, it provides greater accuracy of the correlation. You are welcom
 
 References:-
 
-<a href="https://www.nea.gov.sg/corporate-functions/resources/facts-figures/mq"> NEA/MSS Near real time data </a> </br>
-<a href="http://www.weather.gov.sg/faq/"> Meterological Service Singapore </a> <br>
-<a href="http://www.emesystems.com/davis/documents/D7852%20Installation.pdf"> Tipping Bucket Rain Gauge </a> and 
-<a href="https://en.wikipedia.org/wiki/Rain_gauge"> Rain Gauge Wiki </a><br>
-<a href="https://kids.frontiersin.org/article/10.3389/frym.2018.00038"> How to measure Rain Fall </a><br>
-Google Map <br>
-<a href="https://data.gov.sg/dataset/realtime-weather-readings?resource_id=8bd37e06-cdd7-4ca4-9ad8-5754eb70a33d"> Near Real Time Rainfall Across Singapore dataset </a><br>
-<a href="https://data.gov.sg/dataset/weather-forecast"> 2 Hour Weather Forecast dataset </a><br>
+1. <a href="https://www.nea.gov.sg/corporate-functions/resources/facts-figures/mq"> NEA/MSS Near real time data </a> </br>
+2. <a href="http://www.weather.gov.sg/faq/"> Meterological Service Singapore </a> <br>
+3. <a href="http://www.emesystems.com/davis/documents/D7852%20Installation.pdf"> Tipping Bucket Rain Gauge </a> and 
+4. <a href="https://en.wikipedia.org/wiki/Rain_gauge"> Rain Gauge Wiki </a><br>
+5. <a href="https://kids.frontiersin.org/article/10.3389/frym.2018.00038"> How to measure Rain Fall </a><br>
+6. Google Map <br>
+7. <a href="https://data.gov.sg/dataset/realtime-weather-readings?resource_id=8bd37e06-cdd7-4ca4-9ad8-5754eb70a33d"> Near Real Time Rainfall Across Singapore dataset </a><br>
+8. <a href="https://data.gov.sg/dataset/weather-forecast"> 2 Hour Weather Forecast dataset </a><br>
