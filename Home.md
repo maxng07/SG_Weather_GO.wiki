@@ -153,6 +153,18 @@ Rain Gauge Station -  South Buona Vista Road - Current Measurement - mm/5min: 2
 
 Release 2.0, make use of Haversine Formulae to calculate distance based on Coordinates (Latitutde and Longitude). This workaround town areas to station mapping where the author does not have enough local knowledge and may be hard to pinpoint with Google-Map. With a Mathematical method using Haversine, it can compare and display all Rain Gauge Stations within the user defined radius distance. All Rain Gauge Stations within distance can be correlated and displayed.
 
+```
+The weather forecast for Clementi is Moderate Rain
+Forecast Time: 2019-12-09T11:30:00+08:00
+
+Rain Gauge Station -  Clementi Road - Current Measurement - mm/5min: 0
+Rain Gauge Station -  Kent Ridge Road - Current Measurement - mm/5min: 0
+Rain Gauge Station -  Old Toh Tuck Road - Current Measurement - mm/5min: 0
+Rain Gauge Station -  South Buona Vista Road - Current Measurement - mm/5min: 0
+Rain Gauge Station -  West Coast Highway - Current Measurement - mm/5min: 0.2
+2019-12-09 11:50:00 +0800 +08
+```
+
 Dataset used for correlations:
 
     Mapping for correlation - stations.json
@@ -163,10 +175,11 @@ The software is robust and tested, however the accuracy of the correlation still
 
 References:-
 
-    NEA/MSS Near real time data
-    Meterological Service Singapore
-    Tipping Bucket Rain Gauge and Rain Gauge Wiki
-    How to measure Rain Fall
-    Google Map
-    Near Real Time Rainfall Across Singapore dataset
-    2 Hour Weather Forecast dataset
+<a href="https://www.nea.gov.sg/corporate-functions/resources/facts-figures/mq"> NEA/MSS Near real time data </a> </br>
+<a href="http://www.weather.gov.sg/faq/"> Meterological Service Singapore </a> <br>
+<a href="http://www.emesystems.com/davis/documents/D7852%20Installation.pdf"> Tipping Bucket Rain Gauge </a> and 
+<a href="https://en.wikipedia.org/wiki/Rain_gauge"> Rain Gauge Wiki </a> </br>
+<a href="https://kids.frontiersin.org/article/10.3389/frym.2018.00038"> How to measure Rain Fall </a></br>
+Google Map </br>
+<a href="https://data.gov.sg/dataset/realtime-weather-readings?resource_id=8bd37e06-cdd7-4ca4-9ad8-5754eb70a33d"> Near Real Time Rainfall Across Singapore dataset </a></br>
+<a href="https://data.gov.sg/dataset/weather-forecast"> 2 Hour Weather Forecast dataset </a></br>
