@@ -9,7 +9,7 @@ The 2 datasets measured in different station locations across Singapore, will ne
 Stations.json is a dataset correlating the 2 different station location datasets from MSS. The mapping between these 2 datasets are based on proximity and some degree of local knowledge between Weather station and Rain Gauge station. However, the familiarity and local knowledge of residents will help improve the mapping. Some degree of unknown or "guessimation" are used in the mapping of selected locations where the author has no complete local information. By Open Sourcing the mapping, the author hopes, with the help of others to improves the mapping, allowing more users to benefit on the accuracy of the information.
 
 A sample output from the correlation
-
+```
 clementi 
 The weather forecast for Clementi is Showers
 Valid Start Time: 2019-11-22T12:00:00+08:00
@@ -23,11 +23,13 @@ Valid Start Time: 2019-11-22T12:30:00+08:00
 Valid End Time: 2019-11-22T14:30:00+08:00
 Rain Gauge Station -  Clementi Road - Current Measurement - mm/5min: 0
 2019-11-22 12:55:00 +0800 +08
+```
 
 From the sample output, Weather Forecast for Clementi is shown as "Showers" at 12:30H, but the Rain Gauge reading does not measure any rain. The Weather Forecast is subsequently updated to reflect the rain has passed and is no longer raining in Clementi Town.
 
 In addition, the ingested Rain Fall readings of all stations can be printed out by using the keyword "Rainfall" or "rainfall". This can be used by the User to have an idea if a nearby town or station is experiencing rain, there could be a higher chance of rain, depending on wind conditions.
 
+```
 rainfall
 Admiralty Road West - mm: 0
 Alexandra Road - mm: 0
@@ -81,9 +83,9 @@ Woodlands Avenue 9 - mm: 1.8
 Woodlands Road - mm: 5.6
 Yishun Avenue 5 - mm: 0
 2019-11-24 14:45:00 +0800 +08
-
+```
 In the above example, Woodlands Road experience heavy rain (intensity of 5.6mm measured in 5mins interval) and Woodlands Ave 9 is having a rain fall of 1.8mm at 14:45hour. Output of "All" Weather Forecast to correlate
-
+```
 The weather for All of Singapore
 Valid Start Time: 2019-11-24T14:30:00+08:00
 Valid End Time: 2019-11-24T16:30:00+08:00
@@ -134,9 +136,9 @@ Western Islands Light Showers
 Western Water Catchment Heavy Thundery Showers with Gusty Winds
 Woodlands Heavy Thundery Showers with Gusty Winds
 Yishun Heavy Thundery Showers with Gusty Winds
-
+```
 At times, you might want to know the Rain situation a distance from where you are. It is possible to correlate Rain fall measurement seen in all Rain Gauge Stations within the radius distance of the query town area. In the example below, all Rain Gauge measurement within a 7.5km radius from "Clementi" Town Area are shown. At this time, you can manually edit and add in the additional available station's readings you will like on the stations.json file. Using Latitude and Longitude to calculate stations distance within 7.5km could be a considered option or you can verify this with Google-Map. Having an external json file option provides greater flexibility. The auto calculation could be baked into the code in the future if this proves useful after careful monitoring, using Haversine Distance calculations.
-
+```
 The weather forecast for Clementi is Heavy Thundery Showers with Gusty Winds
 Forecast Time: 2019-12-02T14:39:00+08:00
 
@@ -147,6 +149,7 @@ Rain Gauge Station -  Bukit Timah Road - Current Measurement - mm/5min: 4.2
 Rain Gauge Station -  Old Toh Tuck Road - Current Measurement - mm/5min: 0
 Rain Gauge Station -  South Buona Vista Road - Current Measurement - mm/5min: 2
 2019-12-02 14:55:00 +0800 +08
+```
 
 Release 2.0, make use of Haversine Formulae to calculate distance based on Coordinates (Latitutde and Longitude). This workaround town areas to station mapping where the author does not have enough local knowledge and may be hard to pinpoint with Google-Map. With a Mathematical method using Haversine, it can compare and display all Rain Gauge Stations within the user defined radius distance. All Rain Gauge Stations within distance can be correlated and displayed.
 
