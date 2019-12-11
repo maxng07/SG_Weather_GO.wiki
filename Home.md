@@ -171,7 +171,7 @@ Dataset used for correlations:
    
 
 Using Haversine, it provides greater accuracy of the correlation. You are welcome to download a copy of the software 
-<a href="https://github.com/maxng07/SG_Weather_GO/releases/tag/2.0.1"> here </a> and provide any feedback to the author. 
+<a href="https://github.com/maxng07/SG_Weather_GO/releases"> here </a> and provide any feedback to the author. 
 
 References:-
 
