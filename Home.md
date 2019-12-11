@@ -169,6 +169,7 @@ Dataset used for correlations:
 
     Mapping for correlation - stations.json
    
+The author has chosen to split the program into 2, <a href="https://github.com/maxng07/Distance_RainGauge">Calculating Distance between Weather Station and Rain Gauge Stations </a> allows user to defined the distance they want for comparison. The Output will be in JSON format which can be copied to stations.json file. The Weather App then use the stations.json data to perform correlation and output the data.
 
 Using Haversine, it provides greater accuracy of the correlation. You are welcome to download a copy of the software 
 <a href="https://github.com/maxng07/SG_Weather_GO/releases"> here </a> and provide any feedback to the author. 
