@@ -168,8 +168,7 @@ Rain Gauge Station -  West Coast Highway - Current Measurement - mm/5min: 0.2
 Dataset used for correlations:
 
     Mapping for correlation - stations.json
-    Weather Forecast station locations
-    TB1 Rain Gauge station locations
+   
 
 Using Haversine, it provides greater accuracy of the correlation. You are welcome to download a copy of the software 
 <a href="https://github.com/maxng07/SG_Weather_GO/releases/tag/2.0.1"> here </a> and provide any feedback to the author. 
